@@ -20,6 +20,7 @@
 <div id="bar"></div></div>
 
 <div id="title"><div id="hero"><canvas id="crest" width="600" height="600" role="img" aria-label="A roaring horned war mask, half burning rock and half ice, with a glowing brain, a flaming hammer and a frozen sword"></canvas><h1 class="word" id="word" aria-label="Clash of Minds"></h1></div>
+<div id="motb" class="glass" hidden><span>Animations are off, because this device asks for less movement.</span><button id="moton" class="sun">Turn on animations</button></div>
 <p class="say">Answer to build your army. Drop it from the sky. Take the village.</p>
 <div class="modes"><button id="play" style="--i:0;--c:#ff5a2ae6;--d:#ffb01fcc"><canvas id="m0" width="200" height="200"></canvas><span>Solo raid</span><small>You against the village</small></button>
 <button id="teamb" style="--i:1;--c:#b04bffe6;--d:#ff4f9acc"><canvas id="m1" width="200" height="200"></canvas><span>Team battle</span><small>One screen, 2 to 4 teams</small></button>
@@ -55,7 +56,7 @@
 <div id="setts" class="sheet" hidden><section class="glass card"><h2>Settings</h2>
 <h3>Sound</h3><div class="chips"><button class="snd">Sound on</button></div>
 <h3>Effects</h3><div class="chips" id="ssoft"></div><p id="sson"></p>
-<h3>Graphics</h3><div class="chips" id="sgfx"></div><p id="sgn"></p>
+<div id="smot" hidden><h3>Animations</h3><div class="chips" id="smotc"></div><p>This device asks for less movement. You can switch the game's animations on here anyway. The page reloads.</p></div><h3>Graphics</h3><div class="chips" id="sgfx"></div><p id="sgn"></p>
 <div class="pair"><div><h3>Announcer</h3><div class="chips" id="sann"></div></div><div><h3>Read questions aloud</h3><div class="chips"><button id="qread">Off</button></div></div></div>
 <h3>Blocked names</h3><p>Rude names are hidden in live games. Add more words here, separated by commas.</p><input id="sblock" maxlength="1000" aria-label="More words to block in names">
 <h3>Check this device</h3><p>Tests speed, sound, voices, saving and the connection for live games.</p><button id="schk">Check now</button><ul id="sres"></ul>
