@@ -1,0 +1,2 @@
+/*! © 2026 CedTEKHub. All rights reserved. Play at https://cedtekhub.github.io/Clash-of-Minds/ */
+if(!["cedtekhub.github.io","localhost","127.0.0.1"].includes(location.hostname)){document.documentElement.innerHTML='<body style="font:20px sans-serif;padding:40px">Clash of Minds is by CedTEKHub. <a href="https://cedtekhub.github.io/Clash-of-Minds/" target="_top">Play the original here</a></body>';throw new Error("Clash of Minds by CedTEKHub")}
